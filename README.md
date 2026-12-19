@@ -1,9 +1,11 @@
 <h1 align="center">Hi 👋, I'm Fanuel</h1>
-<h3 align="center">A Software Developer from Ethiopia who has a passion for mobile development specially Android</h3>
+<h3 align="center">Software Engineer, AI/ML & Data | Building LLM systems, ML datasets and the production software around them</h3>
 
-- 🔭 I’m currently working on Embedded Systems for android with  [Gen AI and Machine Learning](https://github.com/fanuelabebe/Contract_Advisor_RAG)
-
-- 🌱 I’m currently learning **Machine Learning**
+- 🌱 I'm currently learning agentic workflows (LangGraph), experiment design and model evaluation
+- 💼 Previously at Uniken: built training data for a CNN malware detection model (~74K apps) and traced false positives through production logs
+- 🧠 Ask me about LLM evaluation, ML training data, or Android security SDKs
+- 🛠️ Python · SQL · pandas · scikit-learn · LangChain · FastAPI · Docker · Kotlin · Flutter
+- 📫 Reach me at fanuelabebe@gmail.com or on [LinkedIn](https://www.linkedin.com/in/fanuel-abebe/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
