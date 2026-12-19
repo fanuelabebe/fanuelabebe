@@ -5,7 +5,7 @@
 - 💼 Previously at Uniken: built training data for a CNN malware detection model (~74K apps) and traced false positives through production logs
 - 🧠 Ask me about LLM evaluation, ML training data, or Android security SDKs
 - 🛠️ Python · SQL · pandas · scikit-learn · LangChain · FastAPI · Docker · Kotlin · Flutter
-- 📫 Reach me at fanuelabebe@gmail.com or on [LinkedIn](https://www.linkedin.com/in/fanuel-abebe/)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/fanuel-abebe/)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
